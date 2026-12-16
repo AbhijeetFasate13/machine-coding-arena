@@ -1,0 +1,15 @@
+{
+  "slug": "currency-conversion",
+  "title": "Currency Conversion",
+  "description": "Build an in-memory currency exchange service with atomic rate registration, direct and single-hop lookups, and best multi-hop route search over a directed rate graph.",
+  "difficulty": "Easy",
+  "minutes": 60,
+  "tags": [
+    "Graph Algorithms",
+    "Floating-Point Arithmetic",
+    "Parsing",
+    "Currency"
+  ],
+  "type": "build",
+  "order": 25
+}

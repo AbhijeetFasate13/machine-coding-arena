@@ -1,0 +1,16 @@
+{
+  "slug": "comments-and-replies",
+  "title": "Comments & Replies",
+  "description": "Extend a live post system with comments and replies. Design the data model from scratch and build a thread-safe in-memory comment service.",
+  "difficulty": "Easy",
+  "minutes": 45,
+  "tags": [
+    "Backend",
+    "Database",
+    "System Design",
+    "Data Modeling",
+    "Concurrency"
+  ],
+  "type": "build",
+  "order": 2
+}

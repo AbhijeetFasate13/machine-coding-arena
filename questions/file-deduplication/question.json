@@ -1,0 +1,15 @@
+{
+  "slug": "file-deduplication",
+  "title": "File Deduplication",
+  "description": "Build a production-grade file deduplication pipeline with collision-safe hashing, exact content comparison, concurrent processing, and failure isolation.",
+  "difficulty": "Medium",
+  "minutes": 60,
+  "tags": [
+    "File I/O",
+    "Hashing",
+    "Memory Management",
+    "Concurrency"
+  ],
+  "type": "build",
+  "order": 5
+}

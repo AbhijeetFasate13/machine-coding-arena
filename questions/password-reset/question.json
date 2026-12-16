@@ -1,0 +1,16 @@
+{
+  "slug": "password-reset",
+  "title": "Password Reset",
+  "description": "Repair a deterministic password reset service with correct configuration loading, reset-code generation, timezone-aware expiration, password persistence, and one-time code consumption.",
+  "difficulty": "Easy",
+  "minutes": 45,
+  "tags": [
+    "AI Coding",
+    "Debugging",
+    "Configuration Management",
+    "Time Handling",
+    "Security"
+  ],
+  "type": "debug",
+  "order": 15
+}

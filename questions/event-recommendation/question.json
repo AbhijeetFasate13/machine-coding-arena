@@ -1,0 +1,16 @@
+{
+  "slug": "event-recommendation",
+  "title": "Event Recommendation System",
+  "description": "Repair a composable rule engine for event recommendations with correct location, weekend, and price rules, stateless rule reuse, and tiered results with a fallback.",
+  "difficulty": "Medium",
+  "minutes": 60,
+  "tags": [
+    "AI Coding",
+    "Debugging",
+    "Design Patterns",
+    "Rule Engine",
+    "Ranking"
+  ],
+  "type": "debug",
+  "order": 23
+}

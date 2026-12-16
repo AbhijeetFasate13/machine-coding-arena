@@ -1,0 +1,16 @@
+{
+  "slug": "return-approval-engine",
+  "title": "Return Approval Engine",
+  "description": "Repair a strict JSON-subset parser and a return-policy engine with correct validation, risk scoring, ordered rejection rules, and per-line error isolation.",
+  "difficulty": "Hard",
+  "minutes": 75,
+  "tags": [
+    "Debugging",
+    "Parsing",
+    "Input Validation",
+    "Rule Engine",
+    "Error Isolation"
+  ],
+  "type": "debug",
+  "order": 22
+}

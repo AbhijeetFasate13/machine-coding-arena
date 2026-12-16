@@ -1,0 +1,10 @@
+{
+  "slug": "rate-limiter",
+  "title": "Rate Limiter",
+  "description": "Build a rate limiter that guards an LLM API gateway. Real concurrency, two policies, pure in-memory design.",
+  "difficulty": "Easy",
+  "minutes": 45,
+  "tags": ["API Design", "Backend", "Concurrency", "In-Memory", "Rate Limiting"],
+  "type": "build",
+  "order": 1
+}

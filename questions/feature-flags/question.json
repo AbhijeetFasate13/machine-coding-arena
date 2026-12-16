@@ -1,0 +1,15 @@
+{
+  "slug": "feature-flags",
+  "title": "Feature flag",
+  "description": "Build a deterministic feature flag and A/B experiment assignment service with rule-based targeting and percentage rollouts.",
+  "difficulty": "Medium",
+  "minutes": 60,
+  "tags": [
+    "Hashing",
+    "Locking",
+    "Deterministic Assignment",
+    "Feature Flags"
+  ],
+  "type": "build",
+  "order": 6
+}

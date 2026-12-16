@@ -1,0 +1,15 @@
+{
+  "slug": "keyword-user-blocking",
+  "title": "Keyword and User Blocking",
+  "description": "Implement a content admission service with keyword matching, user blocking, strike tracking, and concurrency safety.",
+  "difficulty": "Medium",
+  "minutes": 60,
+  "tags": [
+    "Input Validation",
+    "State Management",
+    "Concurrency",
+    "Moderation"
+  ],
+  "type": "build",
+  "order": 13
+}

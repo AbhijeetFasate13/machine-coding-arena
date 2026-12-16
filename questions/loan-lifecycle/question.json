@@ -1,0 +1,15 @@
+{
+  "slug": "loan-lifecycle",
+  "title": "Loan Lifecycle & Balance Management",
+  "description": "Repair a production-style in-memory loan service with correct loan creation, funding, repayment, balance transfers, and concurrent state transitions.",
+  "difficulty": "Medium",
+  "minutes": 60,
+  "tags": [
+    "AI Coding",
+    "Debugging",
+    "Concurrency",
+    "Transactions"
+  ],
+  "type": "debug",
+  "order": 8
+}

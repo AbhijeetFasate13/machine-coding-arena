@@ -1,0 +1,16 @@
+{
+  "slug": "payments-api",
+  "title": "Payments API",
+  "description": "Complete a SQLite-backed account service that records payments, computes balances, and persists data across restarts.",
+  "difficulty": "Medium",
+  "minutes": 60,
+  "tags": [
+    "Database",
+    "REST API",
+    "Data Persistence",
+    "SQLite",
+    "Express"
+  ],
+  "type": "build",
+  "order": 27
+}

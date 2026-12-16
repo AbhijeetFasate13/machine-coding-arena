@@ -1,0 +1,62 @@
+{
+  "name": "machine-coding-arena",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A curated collection of machine coding interview challenges with a Docker-first workflow.",
+  "license": "MIT",
+  "author": "Abhijeet Fasate",
+  "type": "module",
+  "homepage": "https://github.com/AbhijeetFasate13/machine-coding-arena#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AbhijeetFasate13/machine-coding-arena.git"
+  },
+  "bugs": {
+    "url": "https://github.com/AbhijeetFasate13/machine-coding-arena/issues"
+  },
+  "keywords": [
+    "machine-coding",
+    "coding-interview",
+    "interview-practice",
+    "typescript",
+    "docker",
+    "system-design",
+    "concurrency"
+  ],
+  "engines": {
+    "node": ">=22.12"
+  },
+  "packageManager": "npm@11.7.0",
+  "bin": {
+    "mc": "./bin/mc.mjs"
+  },
+  "scripts": {
+    "mc": "node bin/mc.mjs",
+    "test": "vitest run tests/meta.test.ts",
+    "test:meta": "vitest run tests/meta.test.ts",
+    "test:all": "vitest run questions",
+    "test:solutions": "node scripts/verify-solutions.mjs",
+    "test:starters": "node scripts/verify-starters.mjs",
+    "verify": "node scripts/verify-all.mjs",
+    "typecheck": "tsc --noEmit",
+    "catalog": "node scripts/sync-catalog.mjs",
+    "catalog:check": "node scripts/sync-catalog.mjs --check",
+    "format:check": "node scripts/check-format.mjs",
+    "new": "node scripts/new-question.mjs"
+  },
+  "dependencies": {
+    "better-sqlite3": "13.2.0",
+    "express": "5.3.0",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "9.6.0",
+    "@types/express": "5.0.6",
+    "@types/node": "24.19.5",
+    "@types/supertest": "7.2.1",
+    "supertest": "7.3.2",
+    "tsx": "4.23.16",
+    "typescript": "5.9.3",
+    "vitest": "5.1.2"
+  }
+}

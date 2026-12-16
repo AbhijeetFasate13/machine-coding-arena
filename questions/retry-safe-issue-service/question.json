@@ -1,0 +1,16 @@
+{
+  "slug": "retry-safe-issue-service",
+  "title": "Retry-Safe Issue Service",
+  "description": "Build an issue service with authorization, idempotent creation, optimistic concurrency control, and pagination, exposed through a complete HTTP API.",
+  "difficulty": "Hard",
+  "minutes": 75,
+  "tags": [
+    "API Design",
+    "Idempotency",
+    "Concurrency",
+    "HTTP",
+    "Pagination"
+  ],
+  "type": "build",
+  "order": 11
+}

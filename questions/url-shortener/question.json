@@ -1,0 +1,16 @@
+{
+  "slug": "url-shortener",
+  "title": "URL Shortener Service",
+  "description": "Design the schema, pick a hashing strategy, and implement short code generation and redirects with expiry and access tracking.",
+  "difficulty": "Medium",
+  "minutes": 60,
+  "tags": [
+    "Backend",
+    "Database",
+    "System Design",
+    "Hashing",
+    "Caching"
+  ],
+  "type": "build",
+  "order": 3
+}

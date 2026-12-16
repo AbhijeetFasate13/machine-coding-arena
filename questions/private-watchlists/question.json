@@ -1,0 +1,17 @@
+{
+  "slug": "private-watchlists",
+  "title": "Persistent Private Watchlists",
+  "description": "Repair a SQLite-backed private watchlist service with correct ownership checks, persistence, movie membership management, duplicate handling, and safe deletion.",
+  "difficulty": "Medium",
+  "minutes": 60,
+  "tags": [
+    "AI Coding",
+    "Debugging",
+    "Transactions",
+    "SQLite",
+    "Authorization",
+    "Data Persistence"
+  ],
+  "type": "debug",
+  "order": 14
+}

@@ -1,0 +1,16 @@
+{
+  "slug": "comment-moderation",
+  "title": "Comment Moderation",
+  "description": "Repair an in-memory comment service with content validation, state management, concurrent writes, and failure isolation.",
+  "difficulty": "Medium",
+  "minutes": 60,
+  "tags": [
+    "AI Coding",
+    "Debugging",
+    "Input Validation",
+    "State Management",
+    "Concurrency"
+  ],
+  "type": "debug",
+  "order": 10
+}

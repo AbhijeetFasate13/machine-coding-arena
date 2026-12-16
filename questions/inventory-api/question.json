@@ -1,0 +1,17 @@
+{
+  "slug": "inventory-api",
+  "title": "Inventory API",
+  "description": "Repair a MongoDB-backed inventory API with correct persistence, owner-scoped access, optimistic version control, unique SKUs, and storage error mapping.",
+  "difficulty": "Hard",
+  "minutes": 75,
+  "tags": [
+    "Debugging",
+    "Database",
+    "Authorization",
+    "Optimistic Concurrency",
+    "HTTP",
+    "MongoDB"
+  ],
+  "type": "debug",
+  "order": 21
+}

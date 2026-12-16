@@ -1,0 +1,21 @@
+name: machine-coding-arena
+
+services:
+  dev:
+    build:
+      context: .
+    image: machine-coding-arena:dev
+    working_dir: /app
+    init: true
+    stdin_open: true
+    tty: true
+    volumes:
+      - .:/app
+      - arena-node-modules:/app/node_modules
+    environment:
+      NODE_ENV: development
+      CI: "false"
+    command: ["bash"]
+
+volumes:
+  arena-node-modules:

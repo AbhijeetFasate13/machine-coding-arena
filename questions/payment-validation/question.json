@@ -1,0 +1,15 @@
+{
+  "slug": "payment-validation",
+  "title": "Payment Validation",
+  "description": "Build a payment form validation component that tracks field values and touched state, applies strict per-field rules, and controls when the form can be submitted.",
+  "difficulty": "Medium",
+  "minutes": 60,
+  "tags": [
+    "Input Validation",
+    "State Management",
+    "Boundary Conditions",
+    "Forms"
+  ],
+  "type": "build",
+  "order": 26
+}

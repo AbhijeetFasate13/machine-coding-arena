@@ -1,0 +1,15 @@
+{
+  "slug": "shipping-cost",
+  "title": "Shipping Cost",
+  "description": "Complete a shipping cost service with atomic tiered tariff registration, cumulative per-unit and fixed bracket pricing, ordered error handling, and detached rule listings.",
+  "difficulty": "Medium",
+  "minutes": 60,
+  "tags": [
+    "Parsing",
+    "Transactions",
+    "Integer Overflow",
+    "Pricing"
+  ],
+  "type": "build",
+  "order": 29
+}

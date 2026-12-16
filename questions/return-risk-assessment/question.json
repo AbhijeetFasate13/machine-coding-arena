@@ -1,0 +1,16 @@
+{
+  "slug": "return-risk-assessment",
+  "title": "Return Risk Assessment",
+  "description": "Build a deterministic return risk engine with rule-based scoring, boundary handling, batch evaluation, and strict input validation.",
+  "difficulty": "Easy",
+  "minutes": 45,
+  "tags": [
+    "AI Coding",
+    "Debugging",
+    "Input Validation",
+    "Scoring",
+    "Batch Processing"
+  ],
+  "type": "debug",
+  "order": 9
+}

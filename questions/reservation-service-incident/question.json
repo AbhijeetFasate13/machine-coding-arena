@@ -1,0 +1,15 @@
+{
+  "slug": "reservation-service-incident",
+  "title": "Reservation Service Incident",
+  "description": "Investigate and fix state inconsistency issues in a production reservation service, and safely repair the affected production data.",
+  "difficulty": "Medium",
+  "minutes": 60,
+  "tags": [
+    "AI Coding",
+    "Debugging",
+    "Concurrency",
+    "State Management"
+  ],
+  "type": "debug",
+  "order": 4
+}

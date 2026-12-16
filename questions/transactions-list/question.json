@@ -1,0 +1,15 @@
+{
+  "slug": "transactions-list",
+  "title": "Transactions List",
+  "description": "Complete a transaction list view model with credit/debit filtering, data replacement that keeps the selected filter, and isolated snapshots.",
+  "difficulty": "Medium",
+  "minutes": 60,
+  "tags": [
+    "State Management",
+    "Data Isolation",
+    "Data Transformation",
+    "View Models"
+  ],
+  "type": "build",
+  "order": 28
+}

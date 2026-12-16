@@ -1,0 +1,15 @@
+{
+  "slug": "image-transform-pipeline",
+  "title": "Image Transform Pipeline",
+  "description": "Build a concurrent in-memory image transformation pipeline with deterministic ordering, failure isolation, FIFO admission, and bounded memory usage.",
+  "difficulty": "Medium",
+  "minutes": 45,
+  "tags": [
+    "Concurrency",
+    "Task Scheduling",
+    "Memory Management",
+    "Failure Isolation"
+  ],
+  "type": "build",
+  "order": 7
+}

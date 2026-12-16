@@ -1,0 +1,9 @@
+node_modules
+.git
+.github
+dist
+coverage
+questions/.verify
+.mc-progress.json
+**/*.log
+.DS_Store

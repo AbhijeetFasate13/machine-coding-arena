@@ -1,0 +1,16 @@
+{
+  "slug": "apparel-shopping-cart",
+  "title": "Apparel Shopping Cart",
+  "description": "Build a shopping cart state component with ordered line items, exact integer totals, and isolated snapshots for a supplied storefront.",
+  "difficulty": "Medium",
+  "minutes": 60,
+  "tags": [
+    "State Management",
+    "Data Modeling",
+    "Data Isolation",
+    "Money",
+    "Cart"
+  ],
+  "type": "build",
+  "order": 24
+}

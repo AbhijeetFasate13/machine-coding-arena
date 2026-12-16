@@ -1,0 +1,16 @@
+{
+  "slug": "movie-recommendation",
+  "title": "Personalized Movie Recommendation",
+  "description": "Repair a deterministic movie recommendation system based on user ratings and watch history, including candidate filtering, genre preference scoring, ranking, and result isolation.",
+  "difficulty": "Medium",
+  "minutes": 60,
+  "tags": [
+    "AI Coding",
+    "Debugging",
+    "Recommender Systems",
+    "Ranking",
+    "Data Isolation"
+  ],
+  "type": "debug",
+  "order": 12
+}

@@ -1,0 +1,15 @@
+{
+  "slug": "aggregate-transactions",
+  "title": "Aggregate Transactions",
+  "description": "Complete two functions that aggregate card transactions into receivables and split each receivable among contracts and the merchant using fixed and percentage rules.",
+  "difficulty": "Medium",
+  "minutes": 60,
+  "tags": [
+    "Data Aggregation",
+    "Business Rules",
+    "Integer Arithmetic",
+    "Finance"
+  ],
+  "type": "build",
+  "order": 31
+}

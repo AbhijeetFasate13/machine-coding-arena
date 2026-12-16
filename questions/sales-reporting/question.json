@@ -1,0 +1,15 @@
+{
+  "slug": "sales-reporting",
+  "title": "Sales Reporting",
+  "description": "Complete a SQLite-backed sales report that validates filters, runs parameterized aggregate queries, and returns totals and top-k leaderboards within a row budget.",
+  "difficulty": "Medium",
+  "minutes": 60,
+  "tags": [
+    "Parameterized Queries",
+    "SQL",
+    "Database",
+    "Reporting"
+  ],
+  "type": "build",
+  "order": 30
+}

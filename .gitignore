@@ -1,0 +1,22 @@
+node_modules/
+dist/
+coverage/
+.DS_Store
+*.log
+
+# Local challenge state
+.mc-progress.json
+questions/.verify/
+questions/**/.src-backup-*/
+
+# SQLite scratch files
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Editor
+.idea/
+.vscode/
